@@ -1,0 +1,16 @@
+FROM node:18-alpine
+
+WORKDIR /app
+
+# We only need package.json for installing backend deps
+COPY package.json package-lock.json* ./
+
+# Install only production dependencies (though we share package.json, we'll install all for simplicity)
+RUN npm install
+
+# Copy the server directory
+COPY server/ server/
+
+EXPOSE 5000
+
+CMD ["node", "server/server.js"]
