@@ -7,7 +7,7 @@ echo ==================================================
 echo.
 echo Vui long chon cach khoi chay ung dung:
 echo.
-echo [1] Chay cuc bo (Node.js + React) - Yeu cau chay san SQL Server tren Windows
+echo [1] Chay cuc bo (Node.js + React) - Dung JSON Database sieu nhe, khong can SQL Server
 echo [2] Chay bang Docker (Full-stack tu dong gom ca SQL Server) - Khuyen dung
 echo [3] Tat he thong Docker (Giai phong tai nguyen)
 echo [4] Thoat
@@ -25,8 +25,8 @@ cls
 echo Dang cai dat cac thu vien Node.js...
 call npm install
 echo.
-echo Dang khoi chay Giao dien (Port 3000) va API (Port 5000)...
-call npm run dev-full
+echo Dang khoi chay Giao dien (Port 3000) va API (Port 5000) voi JSON Database (Sieu nhe)...
+call npm run dev-json
 echo.
 pause
 goto menu

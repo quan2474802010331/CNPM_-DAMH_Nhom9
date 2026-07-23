@@ -7,7 +7,9 @@
     "build": "vite build",
     "dev": "vite --port 3000 --open",
     "start-server": "node server/server.js",
-    "dev-full": "concurrently \"npm run dev\" \"npm run start-server\""
+    "start-server-json": "node server/server-json.js",
+    "dev-full": "concurrently \"npm run dev\" \"npm run start-server\"",
+    "dev-json": "concurrently \"npm run dev\" \"npm run start-server-json\""
   },
   "dependencies": {
     "@emotion/react": "11.14.0",
